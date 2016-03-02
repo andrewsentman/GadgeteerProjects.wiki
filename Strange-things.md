@@ -1,7 +1,7 @@
 # Joystick
 ## System.ArgumentException
+https://www.ghielectronics.com/community/forum/topic?id=21251
 
-(https://www.ghielectronics.com/community/forum/topic?id=21251)
 When using the joystick, the following error may occur:
 ```c#
 	#### Exception System.ArgumentException - 0x00000000 (1) ####
