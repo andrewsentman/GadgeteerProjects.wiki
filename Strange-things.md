@@ -1,5 +1,8 @@
 # Joystick
-## System.ArgumentException
+
+The correct orientation of the joystick has the text "Joystick 1.2" at the bottom.
+
+### System.ArgumentException
 https://www.ghielectronics.com/community/forum/topic?id=21251
 
 When using the joystick, the following error may occur:
@@ -24,3 +27,17 @@ To solve this, add the following code to the beginning of ProgramStarted():
 ```c#
     Gadgeteer.Socket.SocketInterfaces.SetAnalogInputFactors(Gadgeteer.Socket.GetSocket(9, false, null, null), 3.3, 0.0, 12);
 ```
+
+# Display
+### Flicker
+If the display flickers, it is because it is clearing the display before you redraw.
+In ProgramStarted(), add:
+```c#
+displayTE35.SimpleGraphics.AutoRedraw = false;
+```
+After finishing drawing to the display, add:
+```c#
+displayTE35.SimpleGraphics.Redraw();
+```
+
+ksrock@eastsidecatholic.org
